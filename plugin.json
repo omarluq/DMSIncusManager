@@ -1,0 +1,14 @@
+{
+  "id": "incusManager",
+  "name": "Incus Manager",
+  "description": "Display Incus instance status and management controls",
+  "version": "0.1.0",
+  "author": "omarluq",
+  "type": "widget",
+  "capabilities": ["incus-management", "dankbar-widget"],
+  "component": "./IncusWidget.qml",
+  "icon": "dashboard",
+  "settings": "./IncusSettings.qml",
+  "requires_dms": ">=0.3.0",
+  "permissions": ["settings_read", "settings_write", "process"]
+}
